@@ -1,5 +1,5 @@
 local MrMythicalLeaderboardData = {
-  lastUpdated = 1796212805,
+  lastUpdated = 1796234406,
   dungeons = {
     ["algethar-academy"] = {
       name = "Algeth'ar Academy",
