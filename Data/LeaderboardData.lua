@@ -1,5 +1,5 @@
 local MrMythicalLeaderboardData = {
-  lastUpdated = 1796256004,
+  lastUpdated = 1796277604,
   dungeons = {
     ["algethar-academy"] = {
       name = "Algeth'ar Academy",
@@ -385,7 +385,7 @@ local MrMythicalLeaderboardData = {
               level = 90,
             },
             {
-              name = "양니리",
+              name = "양니리-305787362",
               class = "Monk",
               spec = "Mistweaver",
               realm = "Azshara",
