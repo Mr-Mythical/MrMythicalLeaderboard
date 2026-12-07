@@ -23,5 +23,17 @@ jobs:
         with:
           fetch-depth: 0  
 
+      - name: Install Lua for smoke tests
+        run: |
+          if ! command -v lua5.1 >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y lua5.1
+          fi
+
+      - name: Refresh and test Raider.IO data
+        run: |
+          python3 scripts/refresh_leaderboard.py --expansion 11
+          lua5.1 tests/leaderboard_smoke.lua
+
       - name: Package and release
         uses: BigWigsMods/packager@v2
