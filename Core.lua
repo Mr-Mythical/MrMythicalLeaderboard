@@ -13,7 +13,6 @@ local GradientsData = MrMythicalLeaderboard.GradientsData
 local ColorUtils = MrMythicalLeaderboard.ColorUtils
 local TimeUtils = MrMythicalLeaderboard.TimeUtils
 local GRADIENTS = GradientsData.GRADIENTS
-local DUNGEONS = {}
 
 local defaults = {
     showScore = true,
@@ -36,22 +35,6 @@ local function initializeSettings()
     end
 end
 
-local function initializeDungeonMapping()
-    if not MrMythicalLeaderboard.DungeonData then
-        return
-    end
-    
-    DUNGEONS = {}
-    for _, dungeon in ipairs(MrMythicalLeaderboard.DungeonData.MYTHIC_MAPS) do
-        local slug = dungeon.name:lower():gsub("[^%w ]", ""):gsub(" ", "-")
-        
-        DUNGEONS[dungeon.id] = {
-            name = dungeon.name,
-            slug = slug
-        }
-    end
-end
-
 --- Event handler for addon initialization
 local eventFrame = CreateFrame("Frame")
 eventFrame:RegisterEvent("ADDON_LOADED")
@@ -62,7 +45,6 @@ eventFrame:SetScript("OnEvent", function(self, event, ...)
         if addonName == "MrMythicalLeaderboard" then
             initializeSettings()
             LeaderboardData = MrMythicalLeaderboard.Data
-            initializeDungeonMapping()
             
             if MrMythicalLeaderboard.Options then
                 MrMythicalLeaderboard.Options.initializeSettings()
@@ -82,11 +64,10 @@ function MrMythicalLeaderboard.showHighestKeys()
     end
     
     local sortedDungeons = {}
-    for dungeonSlug, dungeonData in pairs(LeaderboardData.dungeons) do
+    for _, dungeonData in pairs(LeaderboardData.dungeons) do
         if dungeonData.runs and #dungeonData.runs > 0 then
             local topRun = dungeonData.runs[1]
             table.insert(sortedDungeons, {
-                slug = dungeonSlug,
                 data = dungeonData,
                 run = topRun,
                 score = topRun.score
@@ -167,12 +148,7 @@ function MrMythicalLeaderboard.extractChallengeIDFromTooltip(tooltip)
 end
 
 function MrMythicalLeaderboard.addLeaderboardToTooltip(tooltip, challengeID)
-    local dungeonInfo = DUNGEONS[challengeID]
-    if not dungeonInfo then 
-        return 
-    end
-    
-    local dungeonData = LeaderboardData.dungeons[dungeonInfo.slug]
+    local dungeonData = LeaderboardData and LeaderboardData.dungeons and LeaderboardData.dungeons[challengeID]
     if not dungeonData or not dungeonData.runs or #dungeonData.runs == 0 then 
         return 
     end

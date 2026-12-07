@@ -1,0 +1,5 @@
+ignore:
+  - Data/DungeonData.lua
+  - Data/LeaderboardData.lua
+  - scripts
+  - tests

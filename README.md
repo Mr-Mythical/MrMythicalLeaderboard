@@ -70,3 +70,23 @@ Visit our [GitHub Issues](https://github.com/Mr-Mythical/MrMythicalLeaderboard/i
 **Mr. Mythical Leaderboard - Leaderboard data integration for Mythic+ keystones.**
 
 *Part of the Mr. Mythical addon ecosystem.*
+
+### Refresh the leaderboard data
+
+Regenerate the bundled snapshot from Raider.IO's explicit season and challenge
+map IDs (Python 3.9+):
+
+```sh
+python3 scripts/refresh_leaderboard.py --expansion 11 --season season-mn-2
+lua tests/leaderboard_smoke.lua
+```
+
+Omit `--season` to pick Raider.IO's latest started, still-active main season.
+The script checks that each returned run is from the selected season and map
+before replacing the snapshot. A map with no runs remains in the snapshot
+without a record. If the entire dataset is empty or the feed fails, the
+release stops before uploading instead of republishing stale data.
+
+The tag workflow refreshes and tests the bundled snapshot before packaging.
+The addon loads `Data/RankingsSnapshot.lua`; legacy files are excluded from
+the package even if the previous publisher updates them again.

@@ -1,4 +1,4 @@
-## Interface: 120100
+## Interface: 120107
 ## Title: Mr. Mythical: Leaderboard
 ## Notes: Shows the top Mythic+ runs from Raider.IO with keystone tooltips
 ## Author: Braunerr
@@ -8,9 +8,8 @@
 ## X-Wago-ID: 4N2mZ4GL
 ## SavedVariables: MrMythicalLeaderboardDB
 
-Data\LeaderboardData.lua
+Data\RankingsSnapshot.lua
 Data\ConfigData.lua
-Data\DungeonData.lua
 Data\GradientsData.lua
 Utils\KeystoneUtils.lua
 Utils\ColorUtils.lua
