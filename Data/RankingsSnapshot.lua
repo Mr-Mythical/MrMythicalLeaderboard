@@ -2,7 +2,7 @@
 MrMythicalLeaderboard = MrMythicalLeaderboard or {}
 MrMythicalLeaderboard.Data = {
   season = "season-mn-2",
-  lastUpdated = 1796990404,
+  lastUpdated = 1797012004,
   dungeons = {
     [249] = {
       slug = "kings-rest",
@@ -270,12 +270,12 @@ MrMythicalLeaderboard.Data = {
       runs = {
         {
           rank = 1,
-          score = 561.3,
+          score = 562.5,
           level = 25,
-          time = 1851441,
+          time = 1790881,
           keystoneTime = 1920999,
           chests = 1,
-          completedAt = "2026-11-24T16:14:37.000Z",
+          completedAt = "2026-12-11T14:58:36.000Z",
           roster = {
             {
               name = "Rooiben",
@@ -322,12 +322,12 @@ MrMythicalLeaderboard.Data = {
       runs = {
         {
           rank = 1,
-          score = 549.6,
-          level = 24,
-          time = 1792376,
+          score = 560.6,
+          level = 25,
+          time = 2005153,
           keystoneTime = 2040999,
           chests = 1,
-          completedAt = "2026-12-06T15:39:08.000Z",
+          completedAt = "2026-12-11T16:38:33.000Z",
           roster = {
             {
               name = "Rooiben",
@@ -374,46 +374,46 @@ MrMythicalLeaderboard.Data = {
       runs = {
         {
           rank = 1,
-          score = 547,
+          score = 547.3,
           level = 24,
-          time = 1705334,
+          time = 1690457,
           keystoneTime = 1800999,
           chests = 1,
-          completedAt = "2026-12-11T03:33:04.000Z",
+          completedAt = "2026-12-11T14:02:47.000Z",
           roster = {
             {
-              name = "Elunelol",
+              name = "Rooiben",
               class = "Paladin",
               spec = "Holy",
-              realm = "Elune",
+              realm = "Sylvanas",
               level = 90,
             },
             {
-              name = "Gadriel",
+              name = "Farover",
               class = "Warrior",
               spec = "Arms",
-              realm = "Aerie Peak",
+              realm = "Ravencrest",
               level = 90,
             },
             {
-              name = "Cartidk",
+              name = "Andymuerte",
               class = "Death Knight",
               spec = "Blood",
-              realm = "Area 52",
+              realm = "Tarren Mill",
               level = 90,
             },
             {
-              name = "Shindigw",
+              name = "Casualaddict",
               class = "Rogue",
               spec = "Subtlety",
-              realm = "Area 52",
+              realm = "Kazzak",
               level = 90,
             },
             {
-              name = "Itsgg",
+              name = "Sjelemental",
               class = "Shaman",
               spec = "Elemental",
-              realm = "Illidan",
+              realm = "Twisting Nether",
               level = 90,
             },
           },
