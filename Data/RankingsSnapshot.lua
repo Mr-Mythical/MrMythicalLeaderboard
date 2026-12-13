@@ -2,7 +2,7 @@
 MrMythicalLeaderboard = MrMythicalLeaderboard or {}
 MrMythicalLeaderboard.Data = {
   season = "season-mn-2",
-  lastUpdated = 1797163203,
+  lastUpdated = 1797184803,
   dungeons = {
     [249] = {
       slug = "kings-rest",
@@ -62,12 +62,12 @@ MrMythicalLeaderboard.Data = {
       runs = {
         {
           rank = 1,
-          score = 547.9,
+          score = 548.4,
           level = 24,
-          time = 1771914,
+          time = 1743873,
           keystoneTime = 1920999,
           chests = 1,
-          completedAt = "2026-11-27T13:49:06.000Z",
+          completedAt = "2026-12-13T14:05:06.000Z",
           roster = {
             {
               name = "Rooiben",
