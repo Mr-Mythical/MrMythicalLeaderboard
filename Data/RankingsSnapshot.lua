@@ -2,7 +2,7 @@
 MrMythicalLeaderboard = MrMythicalLeaderboard or {}
 MrMythicalLeaderboard.Data = {
   season = "season-mn-2",
-  lastUpdated = 1797206403,
+  lastUpdated = 1797228002,
   dungeons = {
     [249] = {
       slug = "kings-rest",
