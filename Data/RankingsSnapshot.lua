@@ -2,7 +2,7 @@
 MrMythicalLeaderboard = MrMythicalLeaderboard or {}
 MrMythicalLeaderboard.Data = {
   season = "season-mn-2",
-  lastUpdated = 1797595204,
+  lastUpdated = 1797616805,
   dungeons = {
     [249] = {
       slug = "kings-rest",
@@ -218,46 +218,46 @@ MrMythicalLeaderboard.Data = {
       runs = {
         {
           rank = 1,
-          score = 548.6,
+          score = 548.7,
           level = 24,
-          time = 1625599,
+          time = 1620800,
           keystoneTime = 1800999,
           chests = 1,
-          completedAt = "2026-12-18T10:19:54.000Z",
+          completedAt = "2026-12-18T16:46:19.000Z",
           roster = {
             {
-              name = "快乐朵朵",
+              name = "Rooiben",
               class = "Paladin",
               spec = "Holy",
-              realm = "Frostmourne",
+              realm = "Sylvanas",
               level = 90,
             },
             {
-              name = "Rosebankk",
+              name = "Farover",
               class = "Warrior",
               spec = "Arms",
-              realm = "Burning Blade",
+              realm = "Ravencrest",
               level = 90,
             },
             {
-              name = "神奇的阿诺",
+              name = "Andymuerte",
               class = "Death Knight",
               spec = "Blood",
-              realm = "Shadowmourne",
+              realm = "Tarren Mill",
               level = 90,
             },
             {
-              name = "叶落初冬",
+              name = "Casualaddict",
               class = "Rogue",
               spec = "Subtlety",
-              realm = "World Tree",
+              realm = "Kazzak",
               level = 90,
             },
             {
-              name = "孤独咩",
+              name = "Sjelemental",
               class = "Shaman",
               spec = "Elemental",
-              realm = "Silver Hand",
+              realm = "Twisting Nether",
               level = 90,
             },
           },
@@ -270,12 +270,12 @@ MrMythicalLeaderboard.Data = {
       runs = {
         {
           rank = 1,
-          score = 562.5,
+          score = 562.8,
           level = 25,
-          time = 1790881,
+          time = 1775369,
           keystoneTime = 1920999,
           chests = 1,
-          completedAt = "2026-12-11T14:58:36.000Z",
+          completedAt = "2026-12-18T11:45:47.000Z",
           roster = {
             {
               name = "Rooiben",
