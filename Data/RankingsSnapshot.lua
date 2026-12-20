@@ -2,7 +2,7 @@
 MrMythicalLeaderboard = MrMythicalLeaderboard or {}
 MrMythicalLeaderboard.Data = {
   season = "season-mn-2",
-  lastUpdated = 1797768005,
+  lastUpdated = 1797789605,
   dungeons = {
     [249] = {
       slug = "kings-rest",
@@ -374,46 +374,46 @@ MrMythicalLeaderboard.Data = {
       runs = {
         {
           rank = 1,
-          score = 547.9,
+          score = 548.3,
           level = 24,
-          time = 1662132,
+          time = 1641280,
           keystoneTime = 1800999,
           chests = 1,
-          completedAt = "2026-12-18T02:24:02.000Z",
+          completedAt = "2026-12-20T15:45:42.000Z",
           roster = {
             {
-              name = "Elunelol",
+              name = "Rooiben",
               class = "Paladin",
               spec = "Holy",
-              realm = "Elune",
+              realm = "Sylvanas",
               level = 90,
             },
             {
-              name = "Gadriel",
+              name = "Farover",
               class = "Warrior",
               spec = "Arms",
-              realm = "Aerie Peak",
+              realm = "Ravencrest",
               level = 90,
             },
             {
-              name = "Cartidk",
+              name = "Andymuerte",
               class = "Death Knight",
               spec = "Blood",
-              realm = "Area 52",
+              realm = "Tarren Mill",
               level = 90,
             },
             {
-              name = "Shindigw",
+              name = "Casualaddict",
               class = "Rogue",
               spec = "Subtlety",
-              realm = "Area 52",
+              realm = "Kazzak",
               level = 90,
             },
             {
-              name = "Itsgg",
+              name = "Sjelemental",
               class = "Shaman",
               spec = "Elemental",
-              realm = "Illidan",
+              realm = "Twisting Nether",
               level = 90,
             },
           },
