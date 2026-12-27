@@ -2,7 +2,7 @@
 MrMythicalLeaderboard = MrMythicalLeaderboard or {}
 MrMythicalLeaderboard.Data = {
   season = "season-mn-2",
-  lastUpdated = 1798372802,
+  lastUpdated = 1798394404,
   dungeons = {
     [249] = {
       slug = "kings-rest",
@@ -181,7 +181,7 @@ MrMythicalLeaderboard.Data = {
               level = 90,
             },
             {
-              name = "Gadriel",
+              name = "Gadriel-309816290",
               class = "Warrior",
               spec = "Arms",
               realm = "Aerie Peak",
